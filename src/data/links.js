@@ -9,6 +9,7 @@ import slide2Img from "../assets/images/PropsDemo.PNG";
 import slide3Img from "../assets/images/ContextDemo.PNG";
 import slide4Img from "../assets/images/ReduxDemo.PNG";
 import slide5Img from "../assets/images/ZustandDemo.PNG";
+import project1Img from "../assets/images/ProjectAIAcademy.png";
 
 export const linksData = [
   {
@@ -109,9 +110,9 @@ export const linksData = [
    {
      id: 12,
      title: "Capstone Project",
-     description: "Working on that",
-     url: "https://your-hosted-link.com",
+     description: "AI Academy (Learn AI with AI)",
+     url: "https://aiacademyt.vercel.app/",
      category: "Projects",
-     image: "https://link-to-screenshot.com/billbuddy.png"
+     image: project1Img
   },
 ];
