@@ -10,6 +10,7 @@ import slide3Img from "../assets/images/ContextDemo.PNG";
 import slide4Img from "../assets/images/ReduxDemo.PNG";
 import slide5Img from "../assets/images/ZustandDemo.PNG";
 import project1Img from "../assets/images/ProjectAIAcademy.png";
+import project2Img from "../assets/images/Gepcotoolshub.png";
 
 export const linksData = [
   {
@@ -114,5 +115,14 @@ export const linksData = [
      url: "https://aiacademyt.vercel.app/",
      category: "Projects",
      image: project1Img
+  },
+
+  {
+     id: 13,
+     title: "GEPCO ToolsHub",
+     description: "GEPCO Tools (Revenue Office Assistant )",
+     url: "https://gepcotoolshub.vercel.app/",
+     category: "GEPCO Tools",
+     image: project2Img
   },
 ];
